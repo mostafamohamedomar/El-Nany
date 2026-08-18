@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="مرشد سياحي في واحة سيوة يقدم رحلات مميزة في الصحراء والبحيرات المالحة وقرية شالي مع تجربة فريدة للسياح المحليين والدوليين."
+    />
+    <title>محمد النني | مرشد سياحي في سيوة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="التنقل الرئيسي">
+        <a href="#home" class="brand" aria-label="العودة إلى أعلى الصفحة">
+          <span class="brand-mark">M</span>
+          <span class="brand-text">Mohamed ElNany</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu">
+          <a href="#home">الرئيسية</a>
+          <a href="#about">من أنا</a>
+          <a href="#gallery">المعرض</a>
+          <a href="#videos">الفيديوهات</a>
+          <a href="#contact">اتصل بي</a>
+          <a href="#contact" class="nav-cta">احجز الآن</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-text">
+            <span class="eyebrow">رحلات أصيلة في قلب الصحراء</span>
+            <h1>اكتشف سحر واحة سيوة مع مرشدك المميز</h1>
+            <p>
+              رحلات شخصية، تجارب فندقية أصيلة، وأجواء متكاملة تجمع بين الطبيعة
+              الخلابة وتقاليد الصحراء المصرية في كل خطوة.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">احجز رحلتك الآن</a>
+              <a href="#gallery" class="btn btn-secondary">استعرض المعرض</a>
+            </div>
+            <ul class="hero-highlights" aria-label="مزايا الرحلات">
+              <li><i class="fa-solid fa-location-dot"></i> جولات مخصصة في سيوة</li>
+              <li><i class="fa-solid fa-mountain-sun"></i> أماكن طبيعية لا تُنسى</li>
+              <li><i class="fa-solid fa-people-group"></i> تجربة معيشية فريدة</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="container about-grid">
+          <div class="about-image-wrap">
+            <div class="image-frame">
+              <img src="img/1.jpg" alt="محمد النني - مرشد سياحي في سيوة" />
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-tag">من أنا</span>
+            <h2>مرشد سياحي يروي لك قصة سيوة بأصالة وشغف</h2>
+            <p>
+              أنا محمد النني، مرشد سياحي متخصص في واحة سيوة، أقدّم رحلات فريدة تجمع
+              بين الطبيعة الساحرة والضيافة المصرية الأصيلة. أعمل على تصميم تجارب
+              شخصية تناسب العائلات، الأصدقاء، والسياح الباحثين عن اكتشاف أماكن تستحق
+              التوقف والتأمل.
+            </p>
+            <div class="about-points">
+              <div class="point-card">
+                <i class="fa-solid fa-briefcase"></i>
+                <div>
+                  <strong>خبرة</strong>
+                  <span>سياحة ميدانية ومرشدية داخل واحة سيوة</span>
+                </div>
+              </div>
+              <div class="point-card">
+                <i class="fa-solid fa-language"></i>
+                <div>
+                  <strong>اللغات</strong>
+                  <span>العربية، الإنجليزية</span>
+                </div>
+              </div>
+              <div class="point-card">
+                <i class="fa-solid fa-heart"></i>
+                <div>
+                  <strong>الشغف</strong>
+                  <span>تقديم تجارب معيشية وتجارب لا تُنسى في سيوة</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-tag">المعرض</span>
+            <h2>صور من سيوة تروي الحكاية</h2>
+          </div>
+          <div class="gallery-grid" data-gallery></div>
+        </div>
+      </section>
+
+      <section id="videos" class="videos section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-tag">الفيديوهات</span>
+            <h2>تجارب وجولات حية من سيوة</h2>
+          </div>
+          <div class="video-grid" data-video-grid></div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="container contact-grid">
+          <div class="contact-info card">
+            <span class="section-tag">تواصل</span>
+            <h2>احجز رحلتك أو اطلب نصيحة خاصة</h2>
+            <p>
+              هل تبحث عن تجربة سياحية مميزة؟ أرحب بك في سيوة بأسلوب شخصي ومميز
+              يناسب احتياجك.
+            </p>
+
+            <div class="contact-list">
+              <a href="tel:+201287862355" class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <span>الهاتف</span>
+                  <strong>+201287862355</strong>
+                </div>
+              </a>
+
+              <a href="mailto:hamoelnany011@gmail.com" class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <span>البريد الإلكتروني</span>
+                  <strong>hamoelnany011@gmail.com</strong>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/elnanyhamo" target="_blank" rel="noreferrer" class="contact-item">
+                <i class="fa-brands fa-instagram"></i>
+                <div>
+                  <span>انستغرام</span>
+                  <strong>@elnanyhamo</strong>
+                </div>
+              </a>
+            </div>
+
+            <div class="social-row">
+              <a href="https://wa.me/201287862355?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%8A%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D8%B3%D8%AA%D8%AE%D8%8C%D8%A7%D8%B1%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%8A%20%D8%A7%D9%82%D9%8A%D8%8C%20%D9%88%D8%A7%D8%AD%D8%A9%20%D8%B3%D9%8A%D9%88%D8%A9%20%D8%B1%D8%A7%D8%AD%D9%88%D9%8B%20%D9%86%D8%A7%D9%82%D8%AF%20%D9%8A%20%D8%AA%D8%86%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D8%AD%D8%88%D8%A7%D8%B1%D8%A9." target="_blank" rel="noreferrer" class="social-btn whatsapp" aria-label="واتساب">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+              <a href="https://www.instagram.com/elnanyhamo" target="_blank" rel="noreferrer" class="social-btn instagram" aria-label="إنستغرام">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="mailto:hamoelnany011@gmail.com" class="social-btn email" aria-label="البريد الإلكتروني">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form card" id="contactForm">
+            <div class="field-group">
+              <label for="name">الاسم</label>
+              <input id="name" name="name" type="text" placeholder="اكتب اسمك" required />
+            </div>
+
+            <div class="field-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input id="email" name="email" type="email" placeholder="example@email.com" required />
+            </div>
+
+            <div class="field-group">
+              <label for="phone">رقم الهاتف</label>
+              <input id="phone" name="phone" type="tel" placeholder="+966 5xx xxx xxx" required />
+            </div>
+
+            <div class="field-group">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full">إرسال الرسالة</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Mohamed ElNany | مرشد سياحي في سيوة</p>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" aria-label="إغلاق المعرض">×</button>
+      <button class="lightbox-arrow prev" aria-label="الصورة السابقة">‹</button>
+      <img src="" alt="صورة معرض" id="lightboxImage" />
+      <button class="lightbox-arrow next" aria-label="الصورة التالية">›</button>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
