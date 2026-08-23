@@ -147,7 +147,6 @@ const renderVideos = () => {
           <div class="video-body">
             <h3>${video.title}</h3>
             <div class="video-meta">
-              <span> </span>
               <span>${video.duration}</span>
             </div>
           </div>
