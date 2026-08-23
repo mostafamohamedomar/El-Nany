@@ -20,7 +20,7 @@ const galleryImages = [
 const videoItems = [
   {
     src: 'vedio/WhatsApp Video 2026-08-18 at 6.14.51 PM.mp4',
-    title: 'جولة في شالي وسيوة',
+    title: 'استكشاف بحيرات الملح الساحرة',
     duration: '02:42'
   },
   {
@@ -30,12 +30,12 @@ const videoItems = [
   },
   {
     src: 'vedio/WhatsApp Video 2026-08-18 at 6.14.53 PM.mp4',
-    title: 'رحلة ثقافية وتجربة معيشية',
+    title: 'اروع اجواء طبيعيه للبحر المتوسط',
     duration: '03:15'
   },
   {
     src: 'vedio/WhatsApp Video 2026-08-18 at 6.14.51 PM (1).mp4',
-    title: 'استكشاف البحيرات المالحة',
+    title: ' عين البحر الطبيعية ',
     duration: '02:18'
   }
 ];
